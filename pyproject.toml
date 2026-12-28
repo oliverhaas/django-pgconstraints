@@ -40,8 +40,8 @@ dev = [
   "pytest-flakefinder==1.1.0",
   "pytest-xdist==3.9.0",
   "ruff==0.17.8",
-  "psycopg[c]==3.3.10",
-  "testcontainers[postgres]==4.15.0",
+  "psycopg[c]==3.3.11",
+  "testcontainers[postgres]==4.16.0",
 ]
 docs = ["mkdocs==1.6.1", "mkdocs-material==9.8.3", "mike==2.2.0"]
 
